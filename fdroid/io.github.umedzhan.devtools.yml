@@ -8,6 +8,7 @@ IssueTracker: https://github.com/umedzhan/devtools/issues
 
 RepoType: git
 Repo: https://github.com/umedzhan/devtools.git
+Binaries: https://github.com/umedzhan/devtools/releases/download/v%v/DevTools-%v.apk
 
 Builds:
   - versionName: 1.0.0
@@ -16,6 +17,8 @@ Builds:
     subdir: app
     gradle:
       - yes
+
+AllowedAPKSigningKeys: 3daf0d38311153c9613fff80465ec8f0fcf68db1c0950215ec3151e8d4a798af
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
