@@ -12,7 +12,7 @@ Repo: https://github.com/umedzhan/devtools.git
 Builds:
   - versionName: 1.0.0
     versionCode: 1
-    commit: v1.0.0
+    commit: 15fb9b7f1476907bceb39b0d8855b0281727cb9c
     subdir: app
     gradle:
       - yes
