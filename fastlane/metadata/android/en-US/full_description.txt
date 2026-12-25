@@ -1,0 +1,21 @@
+DevTools puts 26 everyday developer tools and an API client in one app.
+
+<b>Encryption</b>
+AES (password or key), RSA-OAEP, hashes, HMAC, JWT, password generator, UUID
+
+<b>Encoding and converters</b>
+Base64, URL, HTML, hex, JSON ↔ YAML, JSON ↔ CSV, number bases, Unix time, colors
+
+<b>Text and code</b>
+JSON formatter, regex tester, text diff, Markdown preview, letter case
+
+<b>Network and more</b>
+QR codes, cron, HTTP status codes, URL parser, IPv4 subnets
+
+<b>API client</b>
+Send HTTP requests with parameters, headers, body and authentication. Keep them in collections, use environment variables, and look back through the history. Import cURL commands and Postman collections.
+
+<b>Privacy</b>
+No ads, no trackers, no account. The tools work offline. Only the API client uses the network, and only for the addresses you enter. Saved requests are encrypted on the device.
+
+Available in English and Tajik.
